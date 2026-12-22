@@ -1,0 +1,4 @@
+$ python3 src/check_logic.py tests/synthetic_constraint_violation.csv
+S02: REJECTED (input_a='2'; must be 0 or 1)
+SUMMARY: 1 rows, 0 passed, 1 failed/rejected
+exit code: 1

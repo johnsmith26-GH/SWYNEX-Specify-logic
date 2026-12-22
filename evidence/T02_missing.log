@@ -1,0 +1,4 @@
+$ python3 src/check_logic.py tests/synthetic_missing_input.csv
+S01: REJECTED (input_a=''; must be 0 or 1)
+SUMMARY: 1 rows, 0 passed, 1 failed/rejected
+exit code: 1
