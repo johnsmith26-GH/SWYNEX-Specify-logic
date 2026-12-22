@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,All 16 rows match; exit code 0,"16 passed, 0 failed; exit code 0",PASS,evidence/T01_normal.log
+T02,Missing or empty input,"Row rejected, value not replaced; exit code 1",S01 rejected (input_a empty); exit code 1,PASS,evidence/T02_missing.log
+T03,Constraint violation,Non-binary value rejected; exit code 1,S02 rejected (input_a='2'); exit code 1,PASS,evidence/T03_violation.log
